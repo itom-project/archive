@@ -35,9 +35,11 @@ macro(itom_plugin_option PLUGIN_ID)
     if(WIN32)
         set(INDEX 1)
     elseif(APPLE)
-        set(INDEX 3)
-    elseif(UNIX)
+        set(INDEX 2)
+    elseif(EXISTS "/etc/rpi-issue") # Raspberry Pi OS
         set(INDEX 4)
+    else() # Ubuntu and other Linux distributions
+        set(INDEX 3)
     endif(WIN32)
 
     foreach(PLUGIN_ROW ${PLUGINS_LIST})
