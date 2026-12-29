@@ -43,6 +43,12 @@ set_property(CACHE PLUGIN_BUILD_OPTION PROPERTY STRINGS default setup test)
 #include itom_plugin_option macro
 include(${CMAKE_SOURCE_DIR}/cmake/plugins_options.cmake)
 
+# DslrRemote
+itom_plugin_option(PLUGIN_DslrRemote)
+if(PLUGIN_DslrRemote)
+    add_subdirectory(DslrRemote)
+endif(PLUGIN_DslrRemote)
+
 # PCOSensicam
 if(BUILD_QTVERSION STREQUAL "Qt5")
     itom_plugin_option(PLUGIN_PCOSensicam)

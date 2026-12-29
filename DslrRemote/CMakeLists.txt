@@ -104,7 +104,10 @@ else()
     target_link_libraries(${target_name} ${ITOM_SDK_LIBRARIES} ${QT5_LIBRARIES} ${VISUALLEAKDETECTOR_LIBRARIES} ${QT_LIBRARIES} ${LIBGPHOTO_LIBRARIES})
 endif()
 
-add_dependencies(${target_name} LibUSB)
+# LibUSB is a plugin of the plugins repository
+if(TARGET LibUSB)
+    add_dependencies(${target_name} LibUSB)
+endif()
 
 if(WIN32)
     add_dependencies(${target_name} regex)

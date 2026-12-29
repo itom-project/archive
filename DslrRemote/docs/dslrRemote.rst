@@ -12,7 +12,7 @@
 =============== ========================================================================================================
 
 .. deprecated:: 5.0.0
-    This plugin is deprecated and will be removed in a future release. Use the plugin ``DslrRemote2`` instead.
+    This plugin was moved from the plugins repository to the archive. Use the plugin ``DslrRemote2`` instead.
 
 Overview
 ========
@@ -39,3 +39,4 @@ Changelog
 ==========
 
 * itom setup 2.1.0: Release
+* itom setup 5.0.0: This plugin has been archived and is no longer supported
