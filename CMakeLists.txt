@@ -41,7 +41,7 @@ set(PLUGIN_BUILD_OPTION "default" CACHE STRING "If ITOM plugin build options: de
 set_property(CACHE PLUGIN_BUILD_OPTION PROPERTY STRINGS default setup test)
 
 #include itom_plugin_option macro
-include(${CMAKE_SOURCE_DIR}/cmake/plugins_options.cmake)
+include(${CMAKE_CURRENT_SOURCE_DIR}/cmake/plugins_options.cmake)
 
 # DslrRemote
 itom_plugin_option(PLUGIN_DslrRemote)
